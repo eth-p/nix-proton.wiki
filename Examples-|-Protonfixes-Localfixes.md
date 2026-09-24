@@ -1,6 +1,4 @@
-# Protonfixes Localfixes Examples
-
-## Aniimo
+# Aniimo
 
 ```nix
 nix-proton.protonfixes.localfixes.app."4126040" = {
@@ -29,7 +27,7 @@ nix-proton.protonfixes.localfixes.app."4126040" = {
 };
 ```
 
-## Nioh 3
+# Nioh 3
 
 ```nix
 nix-proton.protonfixes.localfixes.app."3681010" = {
